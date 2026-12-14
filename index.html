@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+
+<body>
+    <main>
+        <hr>
+        <center>
+            <h1>User Form</h1>
+            <h2>Please fill the details to continue</h2>
+        </center>
+        <hr>
+
+        <fieldset style="width: fit-content; margin: auto;">
+            <legend>Form Details</legend>
+
+            <form action="success.html">
+                <table>
+                    <!-- Email -->
+                    <tr>
+                        <td>Email:</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input type="email" name="email" placeholder="Enter your Email" required>
+                        </td>
+                    </tr>
+
+                    <!-- Password -->
+                    <tr>
+                        <td>Password:</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input type="password" name="password" placeholder="Password" required>
+                        </td>
+                    </tr>
+
+                    <!-- Radio Buttons -->
+                    <tr>
+                        <td>Gender:</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input type="radio" name="gender" value="male" required> Male
+                            <input type="radio" name="gender" value="female"> Female
+                        </td>
+                    </tr>
+
+                    <!-- Multiple Checkboxes (Skills) -->
+                    <tr>
+                        <td>Select Skills:</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input type="checkbox" name="skills" value="html"> HTML
+                            <input type="checkbox" name="skills" value="css"> CSS
+                            <input type="checkbox" name="skills" value="js"> JavaScript
+                        </td>
+                    </tr>
+
+                    <!-- Dropdown -->
+                    <tr>
+                        <td>Select City:</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <select name="city" required>
+                                <option value="">-- Choose City --</option>
+                                <option value="faisalabad">Faisalabad</option>
+                                <option value="lahore">Lahore</option>
+                                <option value="karachi">Karachi</option>
+                            </select>
+                        </td>
+                    </tr>
+
+                    <!-- Single Checkbox (Terms) -->
+                    <tr>
+                        <td>
+                            <br>
+                            <input type="checkbox" name="terms" required> I agree to terms & conditions
+                        </td>
+                    </tr>
+
+                    <!-- Submit Button -->
+                    <tr>
+                        <td>
+                            <br>
+                            <center>
+                                <input type="submit" value="Submit">
+                            </center>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </fieldset>
+    </main>
+
+    <hr>
+    <footer>
+        <center>Copyright &copy; 2026. All rights reserved</center>
+    </footer>
+</body>
+
+</html>
